@@ -35,14 +35,14 @@ import streamlit as st
 
 try:
     import swisseph as swe
-except ImportError:
-    st.error("pyswisseph ontbreekt. Installeer met: `pip install pyswisseph`")
+except Exception as e:
+    st.error(f"pyswisseph kon niet geladen worden. Technische foutmelding:\n\n`{type(e).__name__}: {e}`")
     st.stop()
 
 try:
     import yfinance as yf
-except ImportError:
-    st.error("yfinance ontbreekt. Installeer met: `pip install yfinance`")
+except Exception as e:
+    st.error(f"yfinance kon niet geladen worden. Technische foutmelding:\n\n`{type(e).__name__}: {e}`")
     st.stop()
 
 from scipy import stats
