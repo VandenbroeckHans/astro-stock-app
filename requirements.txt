@@ -1,0 +1,7 @@
+numpy
+pandas
+plotly
+pyswisseph
+scipy
+streamlit
+yfinance
